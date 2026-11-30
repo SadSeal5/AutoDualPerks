@@ -1,5 +1,7 @@
 # AutoDualPerks
 
+> **Note:** Active development, MCM v5 configuration, companion/AI lord toggles, and new modules now live in the unified **[BannerlordSmartSuite](https://github.com/SadSeal5/BannerlordSmartSuite)** repository (v1.4.0). This standalone repository is kept for legacy single-mod reference.
+
 **AutoDualPerks** is a lightweight, crash-free mod for **Mount & Blade II: Bannerlord** (v1.4.8+) that automatically unlocks both perk options for the player character whenever skill level requirements are met.
 
 ## Features
